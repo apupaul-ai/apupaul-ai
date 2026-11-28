@@ -35,29 +35,61 @@
 
 ## 👨‍💻 About me
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:58E6D9&height=60&section=header&text=Turning%20data%20into%20intelligence&fontSize=24&fontColor=ffffff" width="100%" alt="banner"/>
+
+<p>
+I'm a student in the <b>Department of Computing &amp; Information Systems at Daffodil International University</b>,<br/>
+focused on <b>AI and Machine Learning</b>. I like taking messy, real-world data and turning it into<br/>
+something useful, from research pipelines to full-stack apps.
+</p>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-6C63FF?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Big%20Data-4F8CFF?style=for-the-badge&logo=apachespark&logoColor=white" alt="Big Data"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+
+<br/><br/>
+
 <table>
 <tr>
-<td width="62%" valign="top">
-
-I'm a student in the **Department of Computing & Information Systems at Daffodil International University**, focused on **AI and Machine Learning**. I like taking messy, real-world data and turning it into something useful, from research pipelines to full-stack apps.
-
-| | |
-|---|---|
-| 🎓 **Studying** | Computing & Information Systems |
-| 🔬 **Researching** | Fraud detection in digital payments |
-| 🧠 **Learning** | Machine Learning, Big Data Analytics, Spring Boot |
-| 🐍 **Practicing** | Python, daily |
-| 🌍 **Based in** | Bangladesh |
-| 📫 **Reach me** | [LinkedIn](https://www.linkedin.com/in/apu-paul-347680419) · [Email](mailto:apupaul7666100@gmail.com) |
-
+<td align="center" width="33%" valign="top">
+<h2>🎓</h2>
+<b>Studying</b><br/>
+<sub>Computing &amp; Information Systems<br/>Daffodil International University</sub>
 </td>
-<td width="38%" valign="middle" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="230" alt="coding"/>
-
+<td align="center" width="33%" valign="top">
+<h2>🔬</h2>
+<b>Researching</b><br/>
+<sub>Fraud detection in<br/>digital payments</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h2>🧠</h2>
+<b>Learning</b><br/>
+<sub>Machine Learning, Big Data<br/>Analytics, Spring Boot</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top">
+<h2>🐍</h2>
+<b>Practicing</b><br/>
+<sub>Python, every day</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h2>🌍</h2>
+<b>Based in</b><br/>
+<sub>Bangladesh</sub>
+</td>
+<td align="center" width="33%" valign="top">
+<h2>📫</h2>
+<b>Reach me</b><br/>
+<sub><a href="https://www.linkedin.com/in/apu-paul-347680419">LinkedIn</a> · <a href="mailto:apupaul7666100@gmail.com">Email</a></sub>
 </td>
 </tr>
 </table>
+
+</div>
 
 <details>
 <summary><b>🎓 Education & learning path</b></summary>
@@ -127,29 +159,26 @@ flowchart LR
 
 ## 🚀 Projects
 
-| Project | What it does | Stack |
+| Project | About | Repo |
 |---|---|---|
-| 🏋️ **IronPulse / SAZIM GYM** | E-commerce storefront combined with an enterprise CRM | `React` `Express` |
-| 🏙️ **Smart City Infrastructure Auditor** | Citizens report issues and the PWA auto-routes each one to the right city ward | `PWA` `PostGIS` |
-| 👥 **Employee Management System** | RESTful CRUD API for managing employees | `Spring Boot` `JPA` `H2` |
-| 🌴 **Bangladesh Tourism Website** | Full-stack tourism website for a Web Engineering course | `PHP` `Tailwind` |
-| 🐍 **Python Daily Practice** | Day-by-day Python practice including a calculator build | `Python` |
+| 🫀 **Heart Disease API** | FastAPI service that predicts heart disease from 13 medical attributes using a Random Forest model. Dockerized and deployed on Render. `Python` `FastAPI` `scikit-learn` `Docker` | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/heart-disease-api) |
+| 🏙️ **Smart City Auditor** | Crowdsourced PWA that auto-routes citizen-reported infrastructure issues to the right city ward. `PWA` `PostGIS` | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/smart-city-auditor) |
+| ✈️ **HeyTraveller** | System analysis and UML modeling project: SRS, use case and activity diagrams, with a LaTeX report. | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/hey_traveller) |
+| 🗳️ **DIU Blockchain Voting System** | Blockchain-based voting system for DIU. | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/DIU-Blockchain-Voting-System) |
+| 🎓 **University Grading System** | Grading system for university results. | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/university-grading-system) |
+| 🏦 **Bank Management System** | Bank management system project. | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/bank-management-system) |
+| 🧮 **Simple Calculator** | Calculator built during my daily Python practice. `Python` | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/simple-calculator) |
+| 📘 **CIS324 Course Project** | University project for the CIS324 course. | [![repo](https://img.shields.io/badge/View-Repo-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/apupaul-ai/241-16-005_19_A_CIS324_Project) |
 
 <details>
-<summary><b>🔍 More about each project</b></summary>
+<summary><b>📦 More projects</b></summary>
 <br>
 
-**🏋️ IronPulse / SAZIM GYM**  
-An assignment project that joins a customer-facing store and an internal CRM in one platform, built on React and Express with JSON storage.
-
-**🏙️ Smart City Infrastructure Auditor**  
-A crowdsourced Progressive Web App. Geospatial queries decide which ward a reported problem belongs to, so reports reach the right place automatically.
-
-**👥 Employee Management System**  
-A clean Spring Boot REST service using Spring Data JPA with an H2 database.
-
-**🌴 Bangladesh Tourism Website**  
-A fully functional full-stack site with a PHP backend and Tailwind CSS frontend.
+| Project | About |
+|---|---|
+| 🏋️ **IronPulse / SAZIM GYM** | E-commerce storefront combined with an enterprise CRM. `React` `Express` |
+| 👥 **Employee Management System** | RESTful CRUD API for managing employees. `Spring Boot` `JPA` `H2` |
+| 🌴 **Bangladesh Tourism Website** | Full-stack tourism website for a Web Engineering course. `PHP` `Tailwind` |
 
 </details>
 
