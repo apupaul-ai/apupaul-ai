@@ -23,7 +23,19 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
-      # 2) Stats / languages / productive-time cards
+      # 2) Profile dashboard: repos / stars / commits per language + commits per quarter
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate summary dashboard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          python .github/scripts/generate_summary.py --user "${{ github.repository_owner }}" --out dist/summary.svg
+
+      # 3) Stats / languages / productive-time cards
       - name: Generate profile summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -31,7 +43,7 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
 
-      # 3) Put everything in one folder and publish to the "output" branch
+      # 4) Put everything in one folder and publish to the "output" branch
       - name: Collect files
         run: |
           mkdir -p publish
