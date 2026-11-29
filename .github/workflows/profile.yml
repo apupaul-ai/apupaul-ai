@@ -32,8 +32,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir -p dist
-          python .github/scripts/generate_summary.py --user "${{ github.repository_owner }}" --out dist/summary.svg
+          mkdir -p summary-out
+          python .github/scripts/generate_summary.py --user "${{ github.repository_owner }}" --out summary-out/summary.svg
 
       # 3) Stats / languages / productive-time cards
       - name: Generate profile summary cards
@@ -49,6 +49,7 @@ jobs:
           mkdir -p publish
           cp -r profile-summary-card-output/* publish/ || true
           cp dist/* publish/
+          cp summary-out/* publish/
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
