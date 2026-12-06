@@ -4,58 +4,75 @@
 
 <br/>
 
-[LinkedIn](https://www.linkedin.com/in/apu-paul-347680419) &nbsp;·&nbsp; [Email](mailto:apupaul7666100@gmail.com) &nbsp;·&nbsp; [Repositories](https://github.com/apupaul-ai?tab=repositories)
+<a href="https://github.com/apupaul-ai"><img src="https://img.shields.io/badge/GitHub-apupaul--ai-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/apu-paul-347680419/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="mailto:apupaul7666100@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
-## About
+---
 
-I am a Computing & Information Systems student at Daffodil International University, Bangladesh, building a foundation in machine learning and backend development. I learn by building small, complete projects: a data pipeline, an API, a deployed demo.
+## About Me
 
-## Career objective
+I am a **Computing & Information Systems student at Daffodil International University, Bangladesh**, interested in Artificial Intelligence, Machine Learning and Software Development. I learn by building real applications and turning theory into working projects.
 
-To grow into an AI/ML engineer who can take a model from a notebook to a working, deployed service. I am looking for internships and collaborations where I can learn from experienced engineers and contribute.
+- Studying B.Sc. in Computing & Information Systems at DIU
+- Working toward becoming an AI/ML Engineer
+- Exploring machine learning, data science and model deployment
+- Interested in research and data-driven problem solving
 
-## Education
+**Career goal:** to become an AI/ML Engineer who can develop, deploy and maintain intelligent applications.
+
+## Currently Learning
 
 | | |
 |---|---|
-| **Daffodil International University**, Bangladesh | Department of Computing & Information Systems |
+| **Data science** | Python, NumPy, Pandas, data preprocessing, exploratory data analysis |
+| **Machine learning** | Scikit-learn, deep learning fundamentals |
+| **Engineering** | FastAPI, Spring Boot, Docker, model deployment |
 
-## Currently learning
+## Technical Skills
 
-- Machine learning engineering (bootcamp with weekly Colab assignments)
-- Spring Boot, for wrapping models in REST services
-- Big data analytics
-- Daily Python practice
+<div align="center">
 
-## Skills
+<img src="https://skillicons.dev/icons?i=python,java,js,php,html,css,react,nodejs,express,tailwind,fastapi,spring,postgres,mysql,git,github,docker,vscode&perline=9" alt="Technology stack icons"/>
+
+</div>
 
 | Area | Tools |
 |---|---|
-| **Machine learning** | Python, scikit-learn, XGBoost, SMOTE, Google Colab |
-| **Backend and APIs** | FastAPI, Java, Spring Boot, Spring Data JPA, Express, PHP |
+| **Languages** | Python, Java, JavaScript, PHP, SQL, HTML, CSS |
+| **AI / ML** | Scikit-learn, XGBoost, SMOTE, Google Colab |
+| **Backend** | FastAPI, Spring Boot, Spring Data JPA, Express, REST APIs |
 | **Frontend** | HTML, CSS, JavaScript, React, Tailwind CSS |
-| **Databases** | PostgreSQL / PostGIS, MySQL, SQL, H2 |
-| **Tools** | Git, GitHub, Docker, Render, LaTeX (Overleaf) |
-| **Strengthening** | Pandas, NumPy, Matplotlib, Seaborn |
+| **Databases** | PostgreSQL / PostGIS, MySQL, H2 |
+| **Tools** | Git, GitHub, Docker, Render, Overleaf / LaTeX |
+| **Strengthening** | NumPy, Pandas, Matplotlib, Seaborn |
 
-## Featured projects
+## Featured Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Heart Disease API](https://github.com/apupaul-ai/heart-disease-api) | FastAPI service that predicts heart disease from 13 medical attributes; Dockerized, demo on Render. | Python, FastAPI, scikit-learn, Docker |
-| [Smart City Auditor](https://github.com/apupaul-ai/smart-city-auditor) | PWA backend for citizen-reported infrastructure issues. Work in progress. | Python, FastAPI, PostGIS |
-| [Pothik](https://github.com/apupaul-ai/241-16-005_19_A_CIS324_Project) | Tourism portal for Bangladesh, with a [live demo](https://pothik-bd.infy.click/pothik/). | PHP, MySQL, Tailwind, JavaScript |
-| [HeyTraveller](https://github.com/apupaul-ai/hey_traveller) | Travel project with backend, frontend and a LaTeX report. | JavaScript, LaTeX |
+### Heart Disease Prediction API
+A REST API that predicts heart disease from 13 clinical attributes using a Random Forest model.
+**Stack:** Python, FastAPI, scikit-learn, Docker, Render
+[Repository](https://github.com/apupaul-ai/heart-disease-api) · [Live API](https://heart-disease-api-8jfd.onrender.com) · [API docs](https://heart-disease-api-8jfd.onrender.com/docs)
+*Educational project. Not for medical diagnosis.*
 
-More repositories: DIU Blockchain Voting System, University Grading System, Bank Management System, Simple Calculator.
+### Pothik: Bangladesh Tourism Portal
+A tourism platform for exploring travel destinations in Bangladesh.
+**Stack:** PHP, MySQL, JavaScript, Tailwind CSS
+[Repository](https://github.com/apupaul-ai/pothik-tourism-portal) · [Live demo](https://pothik-bd.infy.click/pothik/)
 
-## Research interest
+### Smart City Infrastructure Auditor
+A backend for citizen-reported infrastructure issues with location-aware reporting. Work in progress.
+**Stack:** Python, FastAPI, PostgreSQL, PostGIS
+[Repository](https://github.com/apupaul-ai/smart-city-auditor)
 
-**Fraud detection in digital payments using big data analytics.** A university research project on imbalanced card-transaction data, using SMOTE with Logistic Regression, Random Forest and XGBoost, evaluated with ROC-AUC and confusion matrices. Next step: wrap the model in a Spring Boot API.
+## Research Interest
 
-## GitHub stats
+**Fraud detection in digital payments using big data analytics.** A university research project on imbalanced transaction data: preprocessing, SMOTE, Logistic Regression, Random Forest and XGBoost, evaluated with ROC-AUC and confusion matrices.
+**Direction:** reliable fraud detection models, and integrating them with backend services.
+
+## GitHub Statistics
 
 <img src="https://raw.githubusercontent.com/apupaul-ai/apupaul-ai/output/summary.svg" alt="Repos, stars and commits per language, and commits per quarter" width="100%"/>
 
@@ -66,18 +83,25 @@ More repositories: DIU Blockchain Voting System, University Grading System, Bank
 
 </div>
 
+## Contribution Snake
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/apupaul-ai/apupaul-ai/output/snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/apupaul-ai/apupaul-ai/output/snake.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/apupaul-ai/apupaul-ai/output/snake.svg" width="100%"/>
 </picture>
 
-## Connect
+## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/apu-paul-347680419) · [apupaul7666100@gmail.com](mailto:apupaul7666100@gmail.com)
+Based in Bangladesh. Open to learning opportunities, collaborations and AI/ML internships.
+
+[LinkedIn](https://www.linkedin.com/in/apu-paul-347680419/) · [apupaul7666100@gmail.com](mailto:apupaul7666100@gmail.com)
 
 <div align="center">
 
-*Call it an aim, not a dream.*
+**Call it an aim, not a dream.**
 
 </div>
+
+
+
