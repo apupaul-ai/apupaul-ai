@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Apu Paul, Computing and Information Systems student, aspiring AI/ML engineer"/>
+<img src="assets/banner-animated.svg" width="100%" alt="Apu Paul, Computing and Information Systems student, aspiring AI/ML engineer"/>
 
 <br/>
 
